@@ -1,5 +1,23 @@
 # svelte
 
+## 5.63.1
+
+### Patch Changes
+
+- fix: avoid repeatedly scanning rejected trailing-comment gaps in nested expressions ([#19892](https://github.com/sveltejs/svelte/pull/19892))
+
+- fix: fall back to `defaultValue`/`defaultChecked` during server rendering when `value`/`checked` is null or undefined ([#19897](https://github.com/sveltejs/svelte/pull/19897))
+
+- perf: skip comment and parenthesis walks that cannot change an expression ([#19880](https://github.com/sveltejs/svelte/pull/19880))
+
+- fix: warn about ARIA attributes prohibited by explicit and implicit roles ([#19840](https://github.com/sveltejs/svelte/pull/19840))
+
+- fix: warn about classes declared inside top-level functions in `.svelte.js` and `.svelte.ts` modules ([#19729](https://github.com/sveltejs/svelte/pull/19729))
+
+- fix: omit `in undefined` from the component stack of errors in development ([#19822](https://github.com/sveltejs/svelte/pull/19822))
+
+- fix: explain unsupported device pixel content box bindings ([#19893](https://github.com/sveltejs/svelte/pull/19893))
+
 ## 5.63.0
 
 ### Minor Changes
